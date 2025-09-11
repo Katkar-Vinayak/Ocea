@@ -1,0 +1,23 @@
+:root {
+  --radius: 10px;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+html, body {
+  margin: 0;
+}
+
+/* Links */
+a {
+  color: inherit;
+}
+
+/* Utility */
+.paper-section {
+  background: #fff;
+  border: 1px solid #e6eaf2;
+  border-radius: var(--radius);
+}
