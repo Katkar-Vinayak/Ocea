@@ -1,0 +1,162 @@
+.volunteer-dashboard{
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #f5faf7;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 20px;
+      background: linear-gradient(135deg, #00695c, #00897b);
+      color: white;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+    header img { height: 40px; margin-right: 10px; }
+    nav a {
+      color: white; margin: 0 10px; text-decoration: none; font-weight: bold;
+    }
+    nav a:hover { color: #b2dfdb; }
+
+    /* Layout */
+    .container {
+      display: flex;
+      flex: 1;
+      overflow: hidden;
+    }
+    .main-panel {
+      flex: 3;
+      padding: 20px;
+      overflow-y: auto;
+    }
+    .side-panel {
+      flex: 1.2;
+      background: #e0f2f1;
+      border-left: 1px solid #b2dfdb;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Summary cards */
+    .dashboard-summary {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    .summary-card {
+      text-align: center;
+      padding: 20px;
+      font-weight: bold;
+      background: linear-gradient(135deg, #ffffff, #e0f7fa);
+      border-radius: 12px;
+      border: 1px solid #b2dfdb;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    }
+    .summary-card span {
+      display: block;
+      font-size: 22px;
+      margin-top: 8px;
+      color: #00695c;
+    }
+
+    /* Map */
+    iframe {
+      width: 100%;
+      height: 350px;
+      border: none;
+      border-radius: 12px;
+      margin: 20px 0;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Tasks */
+    .task-list {
+      margin-top: 20px;
+    }
+    .task-item {
+      background: #ffffff;
+      border: 1px solid #cce7e6;
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .task-item h4 {
+      margin: 0;
+      font-size: 15px;
+      color: #004d40;
+    }
+
+    /* Quick Actions */
+    .quick-actions {
+      margin: 20px 0;
+    }
+    .quick-actions button {
+      background: #00897b;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      margin: 5px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .quick-actions button:hover { background: #004d40; }
+
+    /* Chat Panel */
+    .chat-header {
+      padding: 12px;
+      background: #004d40;
+      color: white;
+      font-weight: bold;
+      text-align: center;
+    }
+    .chat-box {
+      flex: 1;
+      padding: 10px;
+      overflow-y: auto;
+    }
+    .chat-msg {
+      margin-bottom: 10px;
+    }
+    .chat-msg b { color: #004d40; }
+    .chat-input {
+      display: flex;
+      padding: 10px;
+      border-top: 1px solid #b2dfdb;
+      background: #ffffff;
+    }
+    .chat-input input {
+      flex: 1;
+      padding: 8px;
+      border: 1px solid #b2dfdb;
+      border-radius: 6px;
+    }
+    .chat-input button {
+      margin-left: 8px;
+      background: #00897b;
+      border: none;
+      color: white;
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .chat-input button:hover { background: #004d40; }
+
+    /* Footer */
+    footer {
+      background: #004d40;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
